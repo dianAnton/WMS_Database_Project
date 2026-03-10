@@ -21,6 +21,8 @@ The project focuses on implementing **Relational Database Normalization**, **Aut
 
 ## 🏗️ Warehouse Architecture & Design
 
+<img width="975" height="631" alt="wms-project" src="https://github.com/user-attachments/assets/5d30134c-d32b-45da-9fb4-9c11e1c0ee61" />
+
 The infrastructure is modeled as a 3D coordinate system. Each storage slot is uniquely identified by a 5-tier hierarchical address: **Floor > Aisle > Column > Level > Position**.
 
 
@@ -83,4 +85,5 @@ To explore the WMS environment:
     git clone [https://github.com/yourusername/WMS-Logistics.git](https://github.com/yourusername/WMS-Logistics.git)
     ```
 4.  **Configuration:** Update the connection parameters in `index.php` (host, user, password).
+
 5.  **Run:** Access `http://localhost/WMS-Logistics/index.php` in your browser.
